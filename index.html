@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Gokul S — Portfolio</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet"/>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="bg-canvas"></div>
+    
+    <nav>
+        <a class="nav-logo" href="#">GS</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <div class="hero-left reveal">
+                <div class="hero-badge">Available for Opportunities</div>
+                <h1 class="hero-name">Gokul<br/><em>S.</em></h1>
+                <p class="hero-role"><strong>Mechanical Engineering Student</strong> &middot; Innovator<br/><span class="typer" id="typer"></span><span class="cursor">|</span></p>
+                <div class="hero-stats">
+                    <div class="stat-item"><div class="stat-num">3+</div><div class="stat-lbl">Projects</div></div>
+                    <div class="stat-item"><div class="stat-num">5+</div><div class="stat-lbl">Skills</div></div>
+                    <div class="stat-item"><div class="stat-num">2024</div><div class="stat-lbl">Regulation</div></div>
+                </div>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-p">View Projects</a>
+                    <a href="#contact" class="btn-o">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-right reveal">
+                <div class="photo-wrap">
+                    <div class="glow-ring"></div>
+                    <div class="deco-dot tl"></div><div class="deco-dot tr"></div>
+                    <div class="deco-dot bl"></div><div class="deco-dot br"></div>
+                    <div class="photo-frame" id="photoFrame">
+                        <img src="Gokul.jpg" alt="Gokul S"/>
+                        <div class="photo-overlay"></div>
+                        <div class="photo-label">
+                            <div class="photo-name">Gokul S</div>
+                            <div class="photo-title">Future Engineer &#10023;</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint"><span>Scroll</span><div class="scroll-arrow"></div></div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">My <span>Education</span></h2>
+            <div class="card">
+                <h3>Diploma in Mechanical Engineering</h3>
+                <p><strong>P.S.V. Polytechnic College, Krishnagiri</strong></p>
+                <p style="margin-top: 10px;">Focused on mechanical systems, foundational engineering concepts, and practical lab work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Core <span>Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Communication</div>
+                <div class="skill-tag">Team Leadership</div>
+                <div class="skill-tag">Mechanical Systems</div>
+                <div class="skill-tag">CAD Design</div>
+                <div class="skill-tag">Problem Solving</div>
+                <div class="skill-tag">Project Management</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Recent <span>Projects</span></h2>
+            <div class="card">
+                <h3>Technical & Engineering Initiatives</h3>
+                <p style="margin-top: 10px;">Entry-level portfolio. Currently expanding field knowledge via hands-on engineering lab work, academic foundational concepts, and collaborative design projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Let's <span>Connect</span></h2>
+            <div class="contact-grid">
+                <a href="mailto:tnesh833@gmail.com" class="contact-box">
+                    <span class="label">Email</span>
+                    <span class="value">tnesh833@gmail.com</span>
+                </a>
+                <a href="tel:+916381076215" class="contact-box">
+                    <span class="label">Call</span>
+                    <span class="value">+91 6381076215</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Gokul S. Built with passion & precision.</p>
+    </footer>
+
+    <!-- Vanta Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
